@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بنك الدم - مستشفى صدر العباسية</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f9fa;
+            color: #333;
+        }
+        header {
+            background-color: #c0392b;
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        header p {
+            margin: 5px 0 0 0;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .intro-text {
+            text-align: center;
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .blood-groups {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .blood-card {
+            background-color: #fff;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            text-align: center;
+            padding: 15px;
+            font-weight: bold;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .blood-card:hover {
+            transform: translateY(-5px);
+            border-color: #c0392b;
+        }
+        .blood-type {
+            font-size: 28px;
+            color: #c0392b;
+            margin-bottom: 10px;
+        }
+        .status {
+            font-size: 14px;
+            padding: 5px 10px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+        .available { background-color: #d4edda; color: #155724; }
+        .critical { background-color: #f8d7da; color: #721c24; }
+        
+        .contact-info {
+            background-color: #f1f2f6;
+            padding: 20px;
+            border-radius: 8px;
+            border-right: 5px solid #c0392b;
+        }
+        .contact-info h3 {
+            margin-top: 0;
+            color: #c0392b;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 14px;
+            background-color: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>مستشفى صدر العباسية</h1>
+        <p>خدمات بنك الدم والمخزون الحالي</p>
+    </header>
+
+    <div class="container">
+        <div class="intro-text">
+            <p>مرحباً بكم في صفحة بنك الدم الخاصة بمستشفى صدر العباسية. نهدف من خلال هذه المنصة إلى إحاطتكم بحالة مخزون الفصائل المختلفة لتشجيع المتبرعين وتلبية احتياجات المرضى بشكل عاجل.</p>
+        </div>
+
+        <h2 style="color: #c0392b; border-bottom: 2px solid #f1f2f6; padding-bottom: 10px;">حالة الفصائل الحالية:</h2>
+        
+        <div class="blood-groups">
+            <div class="blood-card">
+                <div class="blood-type">A+</div>
+                <span class="status available">متوفر</span>
+            </div>
+            <div class="blood-card">
+                <div class="blood-type">A-</div>
+                <span class="status critical">عجز شديد</span>
+            </div>
+            <div class="blood-card">
+                <div class="blood-type">B+</div>
+                <span class="status available">متوفر</span>
+            </div>
+            <div class="blood-card">
+                <div class="blood-type">B-</div>
+                <span class="status critical">عجز شديد</span>
+            </div>
+            <div class="blood-card">
+                <div class="blood-type">AB+</div>
+                <span class="status available">متوفر</span>
+            </div>
+            <div class="blood-card">
+                <div class="blood-type">AB-</div>
+                <span class="status critical">عجز شديد</span>
+            </div>
+            <div class="blood-card">
+                <div class="blood-type">O+</div>
+                <span class="status available">متوفر</span>
+            </div>
+            <div class="blood-card">
+                <div class="blood-type">O-</div>
+                <span class="status critical">عجز شديد</span>
+            </div>
+        </div>
+
+        <div class="contact-info">
+            <h3>للتبرع أو الاستفسار:</h3>
+            <p><strong>العنوان:</strong> العباسية، القاهرة - بجوار مستشفى الحميات.</p>
+            <p><strong>مواعيد العمل:</strong> نرجو التواصل مع إدارة المستشفى لتحديد مواعيد بنك الدم الحالية.</p>
+            <p>قطرة دم تساوي حياة.. تبرعك يساهم في إنقاذ حياة مريض صدر.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 جميع الحقوق محفوظة - مستشفى صدر العباسية</p>
+    </footer>
+
+</body>
+</html>
